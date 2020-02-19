@@ -1,3 +1,3 @@
-ARCO1500 is an open source, 8 bit DIY gaming console - both software and hardware.
+ARCO1500 is an open source, 8 bit DIY gaming console - both software and hardware. Check wiki links.
 
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/arco_rectangle.jpg)
+![](https://raw.githubusercontent.com/MichalSkoula/arco-1500/master/assets/product.jpg)
