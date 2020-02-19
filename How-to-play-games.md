@@ -24,14 +24,3 @@ Then you should use Arduino IDE:
 
 1. Open bundled Arduino IDE "arduino/arduino.exe"
 3. Run some games from the "games" directory
-
-## Current games available
-
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/flappy_cat.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/galaxy_madness.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/game_of_life.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/rpg.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/snake.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/space_surfer.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/the_pong.png)
-![](https://github.com/MichalSkoula/arco-1500/blob/master/assets/games/tank92.png)
